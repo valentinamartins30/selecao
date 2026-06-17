@@ -17,6 +17,7 @@
 
 body{
     overflow-x:hidden;
+    background-color: #0A2342;
 }
 
 .banner{
@@ -212,4 +213,156 @@ body{
 
     border: 4px solid #186d2d;
     margin-bottom: 15px;
+}
+
+.jogos{
+    padding: 80px 10%;
+    background: #0a2342; 
+    color: white;
+}
+
+.jogos h2{
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 50px;
+    color: #FFD700; 
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card{
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+
+    padding: 25px;
+    border-radius: 15px;
+
+    text-align: center;
+
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    background: rgba(255,255,255,0.12);
+}
+
+.card h3{
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #fff;
+   
+}
+
+.card p{
+    color: #FFD700;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.card span{
+    display: inline-block;
+    padding: 8px 15px;
+    background: #FFD700;
+    color: #0a2342;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.titulo {
+    font-family: "king shadow", serif;
+}
+
+.apoio {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.apoio h2 {
+    text-align: center;
+    color: #006847; 
+    margin-bottom: 10px;
+    font-family: "king shadow", serif;
+}
+
+.apoio p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+    font-family: 'neogen', serif;
+}
+
+.form-apoio {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-apoio label {
+    font-weight: bold;
+    color: #333;
+}
+
+.form-apoio input,
+.form-apoio textarea {
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-apoio input:focus,
+.form-apoio textarea:focus {
+    border-color: #009739; 
+}
+
+.form-apoio textarea {
+    resize: vertical;
+}
+
+.form-apoio button {
+    background-color: #FFDF00; 
+    color: #006847;
+    font-weight: bold;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-apoio button:hover {
+    background-color: #f5d000;
+}
+
+.footer {
+    background-color: #0A2342; 
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    border-top: 3px solid #FFD700; 
+    margin-top: 50px;
+}
+
+.footer p {
+    margin: 0;
+    font-family: "neogen", sans-serif;
+    letter-spacing: 0.5px;
 }
