@@ -1,3 +1,1 @@
-.logo { 
-
-}
+Esse é um site sobre a seleção brasileira, falando sobre os convocados e dias e horários de jogos, contendo até mesmo um formulário para enviar mensagens de apoio para a seleção!
